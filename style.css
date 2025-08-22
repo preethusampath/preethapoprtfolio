@@ -1,0 +1,50 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #222;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+nav ul li {
+  margin: 5px 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Section colors */
+#home { color: #FF5733; padding: 20px; }
+#about { color: #33A1FF; padding: 20px; }
+#cert { color: #8E44AD; padding: 20px; }
+#skills { color: #28B463; padding: 20px; }
+#contact { color: #D68910; padding: 20px; }
+#profile { color: #CB4335; padding: 20px; }
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
